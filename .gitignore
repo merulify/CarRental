@@ -1,0 +1,52 @@
+# Build Folders
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+# except build/ folder under packages which might contain MSBuild props/targets
+!packages/build/
+
+# Logs
+*.log
+TestResult*/
+
+# Resharper/Analyzer
+_ReSharper*/
+*.DotSettings.user
+.Analyzers/**
+
+# Rider
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Others
+*.cache
+*.dbmdl
+*.jfm
+*.opendb
+*.VC.db
+*.vscode/
+*.vspscc
+*.vssscc
+
+# Publish outputs
+[Bb]in/[Dd]ebug/
+[Bb]in/[Rr]elease/
+
+# Temporary
+*.tmp
+~$*
