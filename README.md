@@ -12,3 +12,6 @@ A simple .NET Framework3.5 console app for managing car rentals.
 ## Build
 Open `CarRental/CarRental.csproj` in Visual Studio and build.
 
+## License
+This project is licensed under the MIT License - see the `LICENSE` file for details.
+
